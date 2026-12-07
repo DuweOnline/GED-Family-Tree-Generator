@@ -4,6 +4,8 @@ A private, self-hosted family tree app. It's a single-page web app with a small 
 
 There's no build step or framework, and the server side has no dependencies beyond PHP.
 
+**New to all this?** Read the [beginner's guide to editing your tree](GUIDE.md) for a step-by-step walkthrough.
+
 ## Features
 
 - **Multiple trees.** Create, import, rename and delete as many trees as you like. Each one is stored on the server and available from any device.
